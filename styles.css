@@ -1,0 +1,160 @@
+/* General */
+body {
+    background: #f6f7fb;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 40px 0;
+    color: #222;
+}
+
+/* Contenedor principal */
+form, table {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    margin: 0 auto 32px auto;
+    padding: 24px;
+    max-width: 1100px;
+    width: 95%;
+}
+
+/* Formulario */
+form {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 24px;
+}
+
+form input {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 1rem;
+    outline: none;
+    transition: border 0.2s;
+    background: #fafbfc;
+}
+
+form input:focus {
+    border: 1.5px solid #b48be4;
+}
+
+form button {
+    background: #7c3aed;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+form button:hover {
+    background: #5f2bb6;
+}
+
+/* Tabla */
+table {
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+    font-size: 1rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+}
+
+thead tr {
+    background: #f3f4f6;
+}
+
+th, td {
+    padding: 14px 12px;
+    text-align: left;
+}
+
+th {
+    font-weight: 700;
+    color: #6b7280;
+    border-bottom: 2px solid #e5e7eb;
+    text-align: center;
+}
+
+tbody tr {
+    background: #fff;
+    border-radius: 12px;
+    transition: box-shadow 0.2s;
+}
+
+tbody tr:not(:last-child) {
+    border-bottom: 1px solid #f1f1f1;
+}
+
+tbody tr:hover {
+    box-shadow: 0 2px 8px rgba(124,58,237,0.07);
+    background: #f9f8fd;
+}
+
+td, th {
+    border: none;
+}
+
+/* Botón eliminar */
+button {
+    background: #f87171;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 7px 14px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #dc2626;
+}
+
+/* Etiquetas de estado de la tabla */
+.estado {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 0.95em;
+    font-weight: 600;
+    color: #fff;
+    width: 80px;
+    text-align: center;
+}
+
+.estado.en-stock {
+    background: #22c55e;
+}
+
+.estado.stock-bajo {
+    background: #ffee00bd;
+    color: #ffffff;
+    text-align: center;
+}
+
+.estado.sin-stock {
+    background: #ef4444;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    form, table {
+        padding: 10px;
+        font-size: 0.95rem;
+    }
+    th, td {
+        padding: 8px 6px;
+    }
+    form {
+        flex-direction: column;
+        gap: 8px;
+        align-items: stretch;
+    }
+}

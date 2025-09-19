@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <form id="formulario">
+        <input type="text" id="nombre" placeholder="Nombre del Producto">
+        <input type="text" id="descripcion" placeholder="Descripcion del Producto">
+        <input type="number" id="precio" placeholder="Precio del Producto">
+        <input type="number" id="stock" placeholder="Stock del Producto">
+        <button type="submit">Crear Producto</button>
+    </form>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Descripcion</th>
+                <th>Precio</th>
+                <th>Stock</th>
+                <th>Estado</th>
+                <th>Actualizacion</th>
+                <th>Eliminar</th>
+            </tr>
+        </thead>
+        <tbody id="tabla-productos">
+
+        </tbody>
+    </table>
+    
+    <script src="script.js"></script>
+</body>
+</html>
